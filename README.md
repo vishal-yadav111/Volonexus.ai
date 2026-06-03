@@ -32,7 +32,7 @@ detects scheduling intent, resolves conflicts, and updates calendars without con
 The platform operates using multiple independent agents, each responsible for a specific part of the workflow.
 </p>
 
-<h2>Preview / Demo</h2>
+<!-- <h2>Preview / Demo</h2>
 
 <table>
   <tr>
@@ -79,9 +79,9 @@ The platform operates using multiple independent agents, each responsible for a 
     </td>
     <td align="center"><i>Feature note</i></td>
   </tr>
-</table>
+</table> -->
 
-<h2>Screenshots Preview</h2>
+<!-- <h2>Screenshots Preview</h2>
 
 <table>
   <tr>
@@ -129,7 +129,7 @@ The platform operates using multiple independent agents, each responsible for a 
   </tr>
 </table>
 
-<hr>
+<hr> -->
 
 <h2>1. Architectural Decisions</h2>
 
